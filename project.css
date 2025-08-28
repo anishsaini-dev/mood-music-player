@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  transition: background 0.4s;
+}
+
+.mood-selector button {
+  font-size: 1.2em;
+  margin: 10px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.player {
+  margin-top: 30px;
+}
+
+#mood-title {
+  margin-bottom: 15px;
+}
+
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+#playlist li {
+  cursor: pointer;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.controls button {
+  margin: 0 10px;
+  padding: 8px 20px;
+  font-size: 1em;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Mood backgrounds */
+body.happy { background: linear-gradient(120deg, #0ae0f4, #1831ac); }
+body.sad { background: linear-gradient(120deg, #387c8170, #66a6ff); }
+body.energetic { background: linear-gradient(120deg, #f7971e, #ffd200); }
+body.relaxed { background: linear-gradient(120deg, #c1dfc4, #deecdd); }

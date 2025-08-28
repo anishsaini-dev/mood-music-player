@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood-based Music Player</title>
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <h1>Mood-based Music Player</h1>
+  <div class="mood-selector">
+    <button data-mood="happy">😊 Happy</button>
+    <button data-mood="sad">😢 Sad</button>
+    <button data-mood="energetic">⚡ Energetic</button>
+    <button data-mood="relaxed">🌙 Relaxed</button>
+  </div>
+  <div class="player">
+    <h2 id="mood-title">Select your mood!</h2>
+    <ul id="playlist"></ul>
+    <audio id="audio" controls></audio>
+    <div class="controls">
+      <button id="prev">Prev</button>
+      <button id="next">Next</button>
+    </div>
+  </div>
+  <script src="project.js"></script>
+</body>
+</html>
